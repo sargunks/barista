@@ -1,0 +1,17 @@
+pipeline{
+    agent any
+    stages{
+        stage('first project'){
+            steps{
+                   sh 'echo hi everyone'
+             }
+        }
+    
+             stage('deploy'){
+                 steps{
+                    sh 'cp -r * /var/www/html/' 
+                 }
+             }
+         
+        }
+    }
